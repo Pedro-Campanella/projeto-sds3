@@ -1,6 +1,6 @@
-# Portfolio Full Stack para Recrutadores
+# Portfolio Full Stack
 
-Projeto transformado para ter mais impacto visual e tecnico em processos seletivos:
+Projeto transformado para ter mais impacto visual e tecnico:
 
 - **Frontend React (Vite)** com multiplas telas:
   - Home

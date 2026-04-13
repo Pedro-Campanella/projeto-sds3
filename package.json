@@ -1,0 +1,13 @@
+{
+  "name": "projeto-sds3-fullstack-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio full stack com frontend React e backend Node/Express",
+  "scripts": {
+    "setup": "npm install --prefix frontend && npm install --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "build": "npm run build --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend"
+  }
+}
